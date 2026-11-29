@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "77887c201761f7fda546",
+      "title": "2027 Intern - Research Scientist",
+      "company": "Adobe",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "Mentorship & Impact: 1:1 mentorship from senior Adobe research scientists, with a direct pipeline to transfer groundbreaking ideas to creative tools used by ...",
+      "url": "https://careers.adobe.com/us/en/job/R173345/2027-Intern-Research-Scientist",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-19T21:38:52+00:00",
+      "last_seen": "2026-11-29T21:20:34+00:00"
+    },
+    {
       "id": "d393b1af27ceb62e9f00",
       "title": "2027 Intern - Research Scientist",
       "company": "Adobe",
@@ -63,38 +95,6 @@
       ],
       "first_seen": "2026-11-28T21:00:15+00:00",
       "last_seen": "2026-11-28T21:00:15+00:00"
-    },
-    {
-      "id": "77887c201761f7fda546",
-      "title": "2027 Intern - Research Scientist",
-      "company": "Adobe",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "Mentorship & Impact: 1:1 mentorship from senior Adobe research scientists, with a direct pipeline to transfer groundbreaking ideas to creative tools used by ...",
-      "url": "https://careers.adobe.com/us/en/job/R173345/2027-Intern-Research-Scientist",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-19T21:38:52+00:00",
-      "last_seen": "2026-11-27T22:04:41+00:00"
     },
     {
       "id": "c378153fd992039f1db4",
@@ -4277,13 +4277,13 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-11-28T21:00:15+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-11-29T21:20:34+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "HK",
-        "SG",
-        "CA"
+        "SG"
       ],
       "raw_results": 9,
       "matched": 0,
@@ -4292,20 +4292,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-11-28T21:00:15+00:00",
-      "region_searched": "CA",
-      "recent_regions": [
-        "CA",
-        "US",
-        "HK",
-        "SG"
-      ],
-      "matched": null,
-      "unresolved": null,
-      "error": "ReadTimeout"
-    },
-    "Autodesk": {
-      "checked_at": "2026-11-28T21:00:15+00:00",
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "SG",
       "recent_regions": [
         "SG",
@@ -4319,14 +4306,29 @@
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "Adobe": {
-      "checked_at": "2026-11-28T21:00:15+00:00",
+    "Autodesk": {
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "HK",
       "recent_regions": [
         "HK",
         "SG",
         "CA",
         "US"
+      ],
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "Adobe": {
+      "checked_at": "2026-11-29T21:20:34+00:00",
+      "region_searched": "US",
+      "recent_regions": [
+        "US",
+        "HK",
+        "SG",
+        "CA"
       ],
       "raw_results": 9,
       "matched": 1,
@@ -4388,27 +4390,27 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: UX researcher PhD intern": {
-      "checked_at": "2026-11-18T21:27:27+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-11-29T21:20:34+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "US",
         "CA",
-        "SG",
-        "HK"
+        "SG"
       ],
-      "raw_results": 1,
+      "raw_results": 2,
       "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: collaborative design fabrication research intern": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-11-29T21:20:34+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "SG",
         "CA",
-        "US",
         "HK"
       ],
       "raw_results": 0,
@@ -5023,7 +5025,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Intuit": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "CA",
       "recent_regions": [
         "CA",
@@ -5036,7 +5038,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "DoorDash": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "SG",
       "recent_regions": [
         "SG",
@@ -5049,7 +5051,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Lyft": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "HK",
       "recent_regions": [
         "HK",
@@ -5062,7 +5064,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Delta": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "US",
       "recent_regions": [
         "US",
@@ -5134,6 +5136,30 @@
     },
     "Apple archive 2026": {
       "checked_at": "2026-11-22T20:23:28+00:00",
+      "region_searched": "US",
+      "recent_regions": [
+        "US"
+      ],
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "ByteDance archive 2025": {
+      "checked_at": "2026-11-29T21:20:34+00:00",
+      "region_searched": "US",
+      "recent_regions": [
+        "US"
+      ],
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "Tencent archive 2026": {
+      "checked_at": "2026-11-29T21:20:34+00:00",
       "region_searched": "US",
       "recent_regions": [
         "US"
@@ -5358,6 +5384,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-29T21:20:34+00:00",
+      "requests": 12,
+      "received": 92,
+      "new_jobs": 0,
+      "new_historical": 0,
+      "new_unconfirmed": 0,
+      "errors": [],
+      "status": "success"
+    },
     {
       "at": "2026-11-28T21:00:15+00:00",
       "requests": 12,
@@ -6014,7 +6050,7 @@
       "status": "partial"
     }
   ],
-  "last_scan": "2026-11-28T21:00:15+00:00",
+  "last_scan": "2026-11-29T21:20:34+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
