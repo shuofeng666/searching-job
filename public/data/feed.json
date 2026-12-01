@@ -1,6 +1,102 @@
 {
   "jobs": [
     {
+      "id": "13ab3778e885f9c65735",
+      "title": "UX Research Intern, Quantitative (Summer 2027)",
+      "company": "Meta",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "UX Research Intern, Quantitative (Summer 2027) Responsibilities. Conduct user research on multiple Meta products and experiences. Collect and analyze user ...",
+      "url": "https://www.metacareers.com/profile/job_details/29109871588622645",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-26T22:24:22+00:00",
+      "last_seen": "2026-12-01T03:56:03+00:00"
+    },
+    {
+      "id": "475653a45f93a3adeb95",
+      "title": "PhD Research Intern, AI Accelerator Design and VLSI - 2027",
+      "company": "NVIDIA",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "... Design: Research and develop creative and innovative numerical methods for quantization, sparsity, or tensor decomposition grounded in computer arithmetic ...",
+      "url": "https://jobs.nvidia.com/careers/job/893397892835",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-10-23T17:53:48+00:00",
+      "last_seen": "2026-12-01T03:56:03+00:00"
+    },
+    {
+      "id": "01c7c9dae8f1e65c1a16",
+      "title": "Research Intern, 2027 Summer U.S. - Careers",
+      "company": "Atlassian",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "... Product, Design, Strategy, and Engineering. You will have the opportunity to ... You will have a background in qualitative (and some quantitative) UX research ...",
+      "url": "https://www.atlassian.com/company/careers/details/26270",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-10-20T18:00:54+00:00",
+      "last_seen": "2026-12-01T03:56:03+00:00"
+    },
+    {
       "id": "77887c201761f7fda546",
       "title": "2027 Intern - Research Scientist",
       "company": "Adobe",
@@ -159,102 +255,6 @@
       ],
       "first_seen": "2026-11-24T00:59:30+00:00",
       "last_seen": "2026-11-26T22:24:22+00:00"
-    },
-    {
-      "id": "13ab3778e885f9c65735",
-      "title": "UX Research Intern, Quantitative (Summer 2027)",
-      "company": "Meta",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "Experience in conducting UX research, experience conducting applied and/or product related research · Experience with primary data collection · Experience with ...",
-      "url": "https://www.metacareers.com/profile/job_details/29109871588622645",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-26T22:24:22+00:00",
-      "last_seen": "2026-11-26T22:24:22+00:00"
-    },
-    {
-      "id": "475653a45f93a3adeb95",
-      "title": "PhD Research Intern, AI Accelerator Design and VLSI - 2027",
-      "company": "NVIDIA",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "... Design: Research and develop creative and innovative numerical methods for quantization, sparsity, or tensor decomposition grounded in computer arithmetic ...",
-      "url": "https://jobs.nvidia.com/careers/job/893397892835",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-10-23T17:53:48+00:00",
-      "last_seen": "2026-11-25T22:36:26+00:00"
-    },
-    {
-      "id": "01c7c9dae8f1e65c1a16",
-      "title": "Research Intern, 2027 Summer U.S. - Careers",
-      "company": "Atlassian",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "... Product, Design, Strategy, and Engineering. You will have the opportunity to ... You will have a background in qualitative (and some quantitative) UX research ...",
-      "url": "https://www.atlassian.com/company/careers/details/26270",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-10-20T18:00:54+00:00",
-      "last_seen": "2026-11-25T22:36:26+00:00"
     },
     {
       "id": "59ea7211bf5edf6bb0f9",
@@ -1505,6 +1505,72 @@
     }
   ],
   "watch_leads": [
+    {
+      "id": "ec0497663a1c669f0b2c",
+      "title": "Research Intern: Human-AI Group Interaction",
+      "company": "Honda",
+      "region": "US",
+      "location": "US",
+      "kind": "web",
+      "description": "Research Intern: Human-AI Group Interaction - Honda Research Institute USA ... This role is intended for a candidate with strong empirical HCI or human factors ...",
+      "url": "https://usa.honda-ri.com/-/research-intern-human-ai-group-interaction-2",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": null,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified",
+        "Year not explicit in job title; placed in research leads"
+      ],
+      "first_seen": "2026-12-01T03:56:03+00:00",
+      "last_seen": "2026-12-01T03:56:03+00:00"
+    },
+    {
+      "id": "c616463c8dc82d18b540",
+      "title": "Research Intern: Embodied Interactions for Groups",
+      "company": "Honda",
+      "region": "US",
+      "location": "US",
+      "kind": "web",
+      "description": "Honda Research Institute USA (HRI-US) is seeking a research intern to design ... The intern will work closely with researchers in human-AI interaction, learning, ...",
+      "url": "https://usa.honda-ri.com/-/research-intern-embodied-interactions-for-groups",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": null,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified",
+        "Year not explicit in job title; placed in research leads"
+      ],
+      "first_seen": "2026-12-01T03:56:03+00:00",
+      "last_seen": "2026-12-01T03:56:03+00:00"
+    },
     {
       "id": "aeaa4e6fed71128b7594",
       "title": "Research Intern, AI-Mediated Reality and Interaction ...",
@@ -4277,12 +4343,12 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "CA",
         "US",
-        "HK",
         "SG"
       ],
       "raw_results": 9,
@@ -4292,27 +4358,27 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "SG",
         "CA",
-        "US",
         "HK"
       ],
       "raw_results": 9,
-      "matched": 0,
+      "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Autodesk": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "HK",
         "SG",
-        "CA",
         "US"
       ],
       "raw_results": 9,
@@ -4322,26 +4388,26 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Adobe": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "US",
         "HK",
-        "SG",
         "CA"
       ],
       "raw_results": 9,
-      "matched": 1,
+      "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Atlassian": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "CA",
       "recent_regions": [
-        "HK",
         "CA",
+        "HK",
         "US"
       ],
       "raw_results": 9,
@@ -4351,11 +4417,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Salesforce": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "SG",
       "recent_regions": [
-        "US",
-        "SG"
+        "SG",
+        "US"
       ],
       "raw_results": 9,
       "matched": 0,
@@ -4364,11 +4430,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Roblox": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "HK",
       "recent_regions": [
-        "CA",
-        "HK"
+        "HK",
+        "CA"
       ],
       "raw_results": 8,
       "matched": 0,
@@ -4377,11 +4443,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Sony": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "US",
       "recent_regions": [
-        "SG",
-        "US"
+        "US",
+        "SG"
       ],
       "raw_results": 9,
       "matched": 0,
@@ -4504,11 +4570,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Samsung": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "HK",
       "recent_regions": [
-        "CA",
         "HK",
+        "CA",
         "SG",
         "US"
       ],
@@ -4549,17 +4615,17 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Honda": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "US",
       "recent_regions": [
-        "SG",
         "US",
+        "SG",
         "HK",
         "CA"
       ],
       "raw_results": 9,
       "matched": 0,
-      "unresolved": 0,
+      "unresolved": 2,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
@@ -4901,27 +4967,27 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: design research": {
-      "checked_at": "2026-11-25T22:36:26+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "SG",
-        "HK",
-        "CA"
+        "HK"
       ],
       "raw_results": 9,
-      "matched": 2,
+      "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: product design creative tools": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-01T03:56:03+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "US",
         "HK",
-        "SG",
         "CA"
       ],
       "raw_results": 1,
@@ -5384,6 +5450,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-01T03:56:03+00:00",
+      "requests": 12,
+      "received": 99,
+      "new_jobs": 0,
+      "new_historical": 0,
+      "new_unconfirmed": 2,
+      "errors": [],
+      "status": "success"
+    },
     {
       "at": "2026-11-29T21:20:34+00:00",
       "requests": 12,
@@ -6050,7 +6126,7 @@
       "status": "partial"
     }
   ],
-  "last_scan": "2026-11-29T21:20:34+00:00",
+  "last_scan": "2026-12-01T03:56:03+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
