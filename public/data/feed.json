@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "ccb76ea0dbc6a911d25b",
+      "title": "Design Technologist Intern FY2027 (Summer) - Job ID",
+      "company": "Amazon",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "As a Design Technologist Intern, you will collaborate with senior technologists and designers to build prototype solutions as part of the product-feature ...",
+      "url": "https://amazon.jobs/jobs/10610836",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "hci_product_design",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-12-02T11:51:27+00:00",
+      "last_seen": "2026-12-02T11:51:27+00:00"
+    },
+    {
       "id": "13ab3778e885f9c65735",
       "title": "UX Research Intern, Quantitative (Summer 2027)",
       "company": "Meta",
@@ -4343,12 +4375,12 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-12-01T03:56:03+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "HK",
         "CA",
-        "US",
         "SG"
       ],
       "raw_results": 9,
@@ -4358,27 +4390,27 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-12-01T03:56:03+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "SG",
-        "CA",
         "HK"
       ],
       "raw_results": 9,
-      "matched": 1,
+      "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Autodesk": {
-      "checked_at": "2026-12-01T03:56:03+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "CA",
         "HK",
-        "SG",
         "US"
       ],
       "raw_results": 9,
@@ -4388,12 +4420,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Adobe": {
-      "checked_at": "2026-12-01T03:56:03+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "SG",
         "US",
-        "HK",
         "CA"
       ],
       "raw_results": 9,
@@ -4630,11 +4662,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Spotify": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "US",
       "recent_regions": [
-        "SG",
         "US",
+        "SG",
         "CA",
         "HK"
       ],
@@ -4697,11 +4729,11 @@
       "error": "ReadTimeout"
     },
     "HP": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "CA",
       "recent_regions": [
-        "HK",
         "CA",
+        "HK",
         "SG",
         "US"
       ],
@@ -4712,11 +4744,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "ByteDance": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "SG",
       "recent_regions": [
-        "US",
         "SG",
+        "US",
         "HK",
         "CA"
       ],
@@ -4727,25 +4759,25 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Tencent": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "HK",
       "recent_regions": [
-        "CA",
         "HK",
+        "CA",
         "US"
       ],
-      "raw_results": 8,
+      "raw_results": 9,
       "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Huawei": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "US",
       "recent_regions": [
-        "SG",
         "US",
+        "SG",
         "CA"
       ],
       "raw_results": 9,
@@ -4997,26 +5029,26 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: UX research": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "CA",
         "HK",
-        "US",
-        "SG"
+        "US"
       ],
       "raw_results": 9,
-      "matched": 2,
+      "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Figma": {
-      "checked_at": "2026-11-26T22:24:22+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "CA",
       "recent_regions": [
-        "HK",
         "CA",
+        "HK",
         "SG"
       ],
       "raw_results": 9,
@@ -5026,12 +5058,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: design technologist": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-02T11:51:27+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "CA",
         "US",
-        "HK",
         "SG"
       ],
       "raw_results": 9,
@@ -5450,6 +5482,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-02T11:51:27+00:00",
+      "requests": 12,
+      "received": 108,
+      "new_jobs": 1,
+      "new_historical": 0,
+      "new_unconfirmed": 0,
+      "errors": [],
+      "status": "success"
+    },
     {
       "at": "2026-12-01T03:56:03+00:00",
       "requests": 12,
@@ -6126,7 +6168,7 @@
       "status": "partial"
     }
   ],
-  "last_scan": "2026-12-01T03:56:03+00:00",
+  "last_scan": "2026-12-02T11:51:27+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
