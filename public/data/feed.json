@@ -4375,12 +4375,12 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "HK",
-        "CA",
         "SG"
       ],
       "raw_results": 9,
@@ -4390,12 +4390,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "CA",
         "US",
-        "SG",
         "HK"
       ],
       "raw_results": 9,
@@ -4405,12 +4405,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Autodesk": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "SG",
         "CA",
-        "HK",
         "US"
       ],
       "raw_results": 9,
@@ -4420,12 +4420,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Adobe": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "HK",
         "SG",
-        "US",
         "CA"
       ],
       "raw_results": 9,
@@ -4677,13 +4677,13 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: HCI research intern": {
-      "checked_at": "2026-11-28T21:00:15+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "SG",
         "CA",
-        "HK",
-        "US"
+        "HK"
       ],
       "raw_results": 9,
       "matched": 0,
@@ -4867,13 +4867,13 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: human AI prototyping": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "SG",
         "US",
-        "CA",
-        "HK"
+        "CA"
       ],
       "raw_results": 1,
       "matched": 0,
@@ -5097,33 +5097,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Notion": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
-      "region_searched": "HK",
-      "recent_regions": [
-        "HK",
-        "CA"
-      ],
-      "raw_results": 9,
-      "matched": 0,
-      "unresolved": 0,
-      "error": null,
-      "meaning": "One search query this run; recent_regions records up to four latest target regions"
-    },
-    "Shure": {
-      "checked_at": "2026-11-27T22:04:41+00:00",
-      "region_searched": "US",
-      "recent_regions": [
-        "US",
-        "SG"
-      ],
-      "raw_results": 9,
-      "matched": 0,
-      "unresolved": 0,
-      "error": null,
-      "meaning": "One search query this run; recent_regions records up to four latest target regions"
-    },
-    "Intuit": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
+      "checked_at": "2026-12-03T15:55:13+00:00",
       "region_searched": "CA",
       "recent_regions": [
         "CA",
@@ -5135,8 +5109,8 @@
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "DoorDash": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
+    "Shure": {
+      "checked_at": "2026-12-03T15:55:13+00:00",
       "region_searched": "SG",
       "recent_regions": [
         "SG",
@@ -5148,8 +5122,8 @@
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "Lyft": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
+    "Intuit": {
+      "checked_at": "2026-12-03T15:55:13+00:00",
       "region_searched": "HK",
       "recent_regions": [
         "HK",
@@ -5161,12 +5135,38 @@
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "Delta": {
-      "checked_at": "2026-11-29T21:20:34+00:00",
+    "DoorDash": {
+      "checked_at": "2026-12-03T15:55:13+00:00",
       "region_searched": "US",
       "recent_regions": [
         "US",
         "SG"
+      ],
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "Lyft": {
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "CA",
+      "recent_regions": [
+        "CA",
+        "HK"
+      ],
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "Delta": {
+      "checked_at": "2026-12-03T15:55:13+00:00",
+      "region_searched": "SG",
+      "recent_regions": [
+        "SG",
+        "US"
       ],
       "raw_results": 9,
       "matched": 0,
@@ -5482,6 +5482,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-03T15:55:13+00:00",
+      "requests": 12,
+      "received": 100,
+      "new_jobs": 0,
+      "new_historical": 0,
+      "new_unconfirmed": 0,
+      "errors": [],
+      "status": "success"
+    },
     {
       "at": "2026-12-02T11:51:27+00:00",
       "requests": 12,
@@ -6168,7 +6178,7 @@
       "status": "partial"
     }
   ],
-  "last_scan": "2026-12-02T11:51:27+00:00",
+  "last_scan": "2026-12-03T15:55:13+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
