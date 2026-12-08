@@ -1,6 +1,70 @@
 {
   "jobs": [
     {
+      "id": "77887c201761f7fda546",
+      "title": "2027 Intern - Research Scientist",
+      "company": "Adobe",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "Mentorship & Impact: 1:1 mentorship from senior Adobe research scientists, with a direct pipeline to transfer groundbreaking ideas to creative tools used by ...",
+      "url": "https://careers.adobe.com/us/en/job/R173345/2027-Intern-Research-Scientist",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-19T21:38:52+00:00",
+      "last_seen": "2026-12-08T03:01:44+00:00"
+    },
+    {
+      "id": "c378153fd992039f1db4",
+      "title": "Design Technologist Intern FY2027 (Summer) - Job ID",
+      "company": "Amazon",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "As a Design Technologist Intern, you will collaborate with senior technologists and designers to build prototype solutions as part of the product-feature ...",
+      "url": "https://www.amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "hci_product_design",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-27T22:04:41+00:00",
+      "last_seen": "2026-12-08T03:01:44+00:00"
+    },
+    {
       "id": "13ab3778e885f9c65735",
       "title": "UX Research Intern, Quantitative (Summer 2027)",
       "company": "Meta",
@@ -63,38 +127,6 @@
       ],
       "first_seen": "2026-10-23T17:53:48+00:00",
       "last_seen": "2026-12-06T21:20:37+00:00"
-    },
-    {
-      "id": "77887c201761f7fda546",
-      "title": "2027 Intern - Research Scientist",
-      "company": "Adobe",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "Mentorship & Impact: 1:1 mentorship from senior Adobe research scientists, with a direct pipeline to transfer groundbreaking ideas to creative tools used by ...",
-      "url": "https://careers.adobe.com/us/en/job/R173345/2027-Intern-Research-Scientist",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-19T21:38:52+00:00",
-      "last_seen": "2026-12-05T21:19:35+00:00"
     },
     {
       "id": "59ea7211bf5edf6bb0f9",
@@ -287,38 +319,6 @@
       ],
       "first_seen": "2026-11-28T21:00:15+00:00",
       "last_seen": "2026-11-28T21:00:15+00:00"
-    },
-    {
-      "id": "c378153fd992039f1db4",
-      "title": "Design Technologist Intern FY2027 (Summer) - Job ID",
-      "company": "Amazon",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "As a Design Technologist Intern, you will collaborate with senior technologists and designers to build prototype solutions as part of the product-feature ...",
-      "url": "https://www.amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "hci_product_design",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-27T22:04:41+00:00",
-      "last_seen": "2026-11-27T22:04:41+00:00"
     },
     {
       "id": "28402ca11327a515cd47",
@@ -4440,12 +4440,12 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "US",
         "HK",
-        "SG",
         "CA"
       ],
       "raw_results": 9,
@@ -4455,46 +4455,46 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "CA",
         "US",
-        "HK",
         "SG"
       ],
-      "raw_results": 9,
-      "matched": 1,
+      "raw_results": 0,
+      "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Autodesk": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "SG",
         "CA",
-        "US",
         "HK"
       ],
       "raw_results": 9,
       "matched": 0,
-      "unresolved": 1,
+      "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Adobe": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "HK",
         "SG",
-        "CA",
         "US"
       ],
-      "raw_results": 0,
-      "matched": 0,
+      "raw_results": 9,
+      "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
@@ -4727,11 +4727,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Spotify": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "SG",
       "recent_regions": [
-        "US",
         "SG",
+        "US",
         "CA",
         "HK"
       ],
@@ -4794,11 +4794,11 @@
       "error": "ReadTimeout"
     },
     "HP": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "HK",
       "recent_regions": [
-        "CA",
         "HK",
+        "CA",
         "SG",
         "US"
       ],
@@ -4809,38 +4809,40 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "ByteDance": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "US",
       "recent_regions": [
-        "SG",
         "US",
+        "SG",
         "HK",
         "CA"
       ],
-      "matched": null,
-      "unresolved": null,
-      "error": "ReadTimeout"
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Tencent": {
-      "checked_at": "2026-12-06T21:20:37+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "CA",
       "recent_regions": [
-        "HK",
         "CA",
+        "HK",
         "US"
       ],
-      "raw_results": 0,
+      "raw_results": 9,
       "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Huawei": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "SG",
       "recent_regions": [
-        "US",
         "SG",
+        "US",
         "CA"
       ],
       "raw_results": 9,
@@ -4930,13 +4932,13 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: human AI prototyping": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "HK",
         "SG",
-        "US",
-        "CA"
+        "US"
       ],
       "raw_results": 1,
       "matched": 0,
@@ -5107,11 +5109,11 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Figma": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "HK",
       "recent_regions": [
-        "CA",
         "HK",
+        "CA",
         "SG"
       ],
       "raw_results": 9,
@@ -5121,12 +5123,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: design technologist": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-08T03:01:44+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "HK",
         "CA",
-        "US",
         "SG"
       ],
       "raw_results": 9,
@@ -5569,6 +5571,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-08T03:01:44+00:00",
+      "requests": 12,
+      "received": 91,
+      "new_jobs": 0,
+      "new_historical": 0,
+      "new_unconfirmed": 0,
+      "errors": [],
+      "status": "success"
+    },
     {
       "at": "2026-12-06T21:20:37+00:00",
       "requests": 12,
@@ -6245,21 +6257,9 @@
         "Spotify: ReadTimeout"
       ],
       "status": "partial"
-    },
-    {
-      "at": "2026-09-18T17:06:45+00:00",
-      "requests": 12,
-      "received": 81,
-      "new_jobs": 0,
-      "new_historical": 0,
-      "new_unconfirmed": 0,
-      "errors": [
-        "Apple: ReadTimeout"
-      ],
-      "status": "partial"
     }
   ],
-  "last_scan": "2026-12-06T21:20:37+00:00",
+  "last_scan": "2026-12-08T03:01:44+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
