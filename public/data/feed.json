@@ -30,7 +30,39 @@
         "No application deadline verified"
       ],
       "first_seen": "2026-11-19T21:38:52+00:00",
-      "last_seen": "2026-12-08T03:01:44+00:00"
+      "last_seen": "2026-12-09T00:08:50+00:00"
+    },
+    {
+      "id": "13ab3778e885f9c65735",
+      "title": "UX Research Intern, Quantitative (Summer 2027)",
+      "company": "Meta",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "UX Research Intern, Quantitative (Summer 2027) Responsibilities. Conduct user research on multiple Meta products and experiences. Collect and analyze user ...",
+      "url": "https://www.metacareers.com/profile/job_details/29109871588622645",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-26T22:24:22+00:00",
+      "last_seen": "2026-12-09T00:08:50+00:00"
     },
     {
       "id": "c378153fd992039f1db4",
@@ -63,38 +95,6 @@
       ],
       "first_seen": "2026-11-27T22:04:41+00:00",
       "last_seen": "2026-12-08T03:01:44+00:00"
-    },
-    {
-      "id": "13ab3778e885f9c65735",
-      "title": "UX Research Intern, Quantitative (Summer 2027)",
-      "company": "Meta",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "UX Research Intern, Quantitative (Summer 2027) Responsibilities. Conduct user research on multiple Meta products and experiences. Collect and analyze user ...",
-      "url": "https://www.metacareers.com/profile/job_details/29109871588622645",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-26T22:24:22+00:00",
-      "last_seen": "2026-12-06T21:20:37+00:00"
     },
     {
       "id": "475653a45f93a3adeb95",
@@ -1600,7 +1600,40 @@
         "Year not explicit in job title; placed in research leads"
       ],
       "first_seen": "2026-09-19T16:32:24+00:00",
-      "last_seen": "2026-12-06T21:20:37+00:00"
+      "last_seen": "2026-12-09T00:08:50+00:00"
+    },
+    {
+      "id": "4da1f4e8891f12783bbb",
+      "title": "User Experience Design (UX) Intern in Niles, Illinois",
+      "company": "Shure",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "Experience – working towards a BA or MA in HCI or ... Modeled by extensive market analysis and economic best practices, Shure offers competitive intern ...",
+      "url": "https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": null,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "hci_product_design",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified",
+        "Year not explicit in job title; placed in research leads"
+      ],
+      "first_seen": "2026-12-09T00:08:50+00:00",
+      "last_seen": "2026-12-09T00:08:50+00:00"
     },
     {
       "id": "5e893927168af3531818",
@@ -4440,12 +4473,12 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-12-08T03:01:44+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "SG",
         "US",
-        "HK",
         "CA"
       ],
       "raw_results": 9,
@@ -4455,42 +4488,42 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-12-08T03:01:44+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "HK",
         "CA",
-        "US",
         "SG"
       ],
-      "raw_results": 0,
-      "matched": 0,
+      "raw_results": 9,
+      "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Autodesk": {
-      "checked_at": "2026-12-08T03:01:44+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "SG",
-        "CA",
         "HK"
       ],
       "raw_results": 9,
       "matched": 0,
-      "unresolved": 0,
+      "unresolved": 1,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Adobe": {
-      "checked_at": "2026-12-08T03:01:44+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "CA",
         "HK",
-        "SG",
         "US"
       ],
       "raw_results": 9,
@@ -4742,34 +4775,30 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: HCI research intern": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "SG",
-        "CA",
         "HK"
       ],
-      "raw_results": 9,
-      "matched": 0,
-      "unresolved": 0,
-      "error": null,
-      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+      "matched": null,
+      "unresolved": null,
+      "error": "HTTP 429"
     },
     "Topic: human AI interaction research internship": {
-      "checked_at": "2026-12-04T21:30:49+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "US",
         "HK",
-        "CA",
-        "SG"
+        "CA"
       ],
-      "raw_results": 0,
-      "matched": 0,
-      "unresolved": 0,
-      "error": null,
-      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+      "matched": null,
+      "unresolved": null,
+      "error": "HTTP 429"
     },
     "Roblox archive 2025": {
       "checked_at": "2026-10-18T16:35:02+00:00",
@@ -5162,33 +5191,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Notion": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
-      "region_searched": "CA",
-      "recent_regions": [
-        "CA",
-        "HK"
-      ],
-      "raw_results": 9,
-      "matched": 0,
-      "unresolved": 0,
-      "error": null,
-      "meaning": "One search query this run; recent_regions records up to four latest target regions"
-    },
-    "Shure": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
-      "region_searched": "SG",
-      "recent_regions": [
-        "SG",
-        "US"
-      ],
-      "raw_results": 9,
-      "matched": 0,
-      "unresolved": 0,
-      "error": null,
-      "meaning": "One search query this run; recent_regions records up to four latest target regions"
-    },
-    "Intuit": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
+      "checked_at": "2026-12-09T00:08:50+00:00",
       "region_searched": "HK",
       "recent_regions": [
         "HK",
@@ -5200,8 +5203,8 @@
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "DoorDash": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
+    "Shure": {
+      "checked_at": "2026-12-09T00:08:50+00:00",
       "region_searched": "US",
       "recent_regions": [
         "US",
@@ -5209,12 +5212,12 @@
       ],
       "raw_results": 9,
       "matched": 0,
-      "unresolved": 0,
+      "unresolved": 1,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "Lyft": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
+    "Intuit": {
+      "checked_at": "2026-12-09T00:08:50+00:00",
       "region_searched": "CA",
       "recent_regions": [
         "CA",
@@ -5226,12 +5229,38 @@
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
-    "Delta": {
-      "checked_at": "2026-12-03T15:55:13+00:00",
+    "DoorDash": {
+      "checked_at": "2026-12-09T00:08:50+00:00",
       "region_searched": "SG",
       "recent_regions": [
         "SG",
         "US"
+      ],
+      "raw_results": 0,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "Lyft": {
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "HK",
+      "recent_regions": [
+        "HK",
+        "CA"
+      ],
+      "raw_results": 9,
+      "matched": 0,
+      "unresolved": 0,
+      "error": null,
+      "meaning": "One search query this run; recent_regions records up to four latest target regions"
+    },
+    "Delta": {
+      "checked_at": "2026-12-09T00:08:50+00:00",
+      "region_searched": "US",
+      "recent_regions": [
+        "US",
+        "SG"
       ],
       "raw_results": 9,
       "matched": 0,
@@ -5571,6 +5600,19 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-09T00:08:50+00:00",
+      "requests": 12,
+      "received": 81,
+      "new_jobs": 0,
+      "new_historical": 0,
+      "new_unconfirmed": 1,
+      "errors": [
+        "Topic: HCI research intern: HTTP 429",
+        "Topic: human AI interaction research internship: HTTP 429"
+      ],
+      "status": "partial"
+    },
     {
       "at": "2026-12-08T03:01:44+00:00",
       "requests": 12,
@@ -6245,21 +6287,9 @@
       "new_unconfirmed": 0,
       "errors": [],
       "status": "success"
-    },
-    {
-      "at": "2026-09-19T16:32:24+00:00",
-      "requests": 12,
-      "received": 90,
-      "new_jobs": 0,
-      "new_historical": 0,
-      "new_unconfirmed": 1,
-      "errors": [
-        "Spotify: ReadTimeout"
-      ],
-      "status": "partial"
     }
   ],
-  "last_scan": "2026-12-08T03:01:44+00:00",
+  "last_scan": "2026-12-09T00:08:50+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
