@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "77887c201761f7fda546",
-      "title": "2027 Intern - Research Scientist",
-      "company": "Adobe",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "Mentorship & Impact: 1:1 mentorship from senior Adobe research scientists, with a direct pipeline to transfer groundbreaking ideas to creative tools used by ...",
-      "url": "https://careers.adobe.com/us/en/job/R173345/2027-Intern-Research-Scientist",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-19T21:38:52+00:00",
-      "last_seen": "2026-12-17T18:29:10+00:00"
-    },
-    {
       "id": "13ab3778e885f9c65735",
       "title": "UX Research Intern, Quantitative (Summer 2027)",
       "company": "Meta",
@@ -62,6 +30,134 @@
         "No application deadline verified"
       ],
       "first_seen": "2026-11-26T22:24:22+00:00",
+      "last_seen": "2026-12-18T18:11:03+00:00"
+    },
+    {
+      "id": "8abdfe0c0d880704f9a5",
+      "title": "User Experience Research Intern, PhD, Summer 2027",
+      "company": "Google",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "Google is a global company and, in order to facilitate efficient collaboration and communication globally, English proficiency is a requirement for this ...",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/137409539979780806-user-experience-research-intern-phd-summer-2027",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-24T00:59:30+00:00",
+      "last_seen": "2026-12-18T18:11:03+00:00"
+    },
+    {
+      "id": "f841690ca21c3c311811",
+      "title": "PhD Research Intern, AI Accelerator Design and VLSI - 2027",
+      "company": "NVIDIA",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "NVIDIA Research is seeking PhD-level students to work as research interns at ... Design: Research and develop creative and innovative numerical methods for ...",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-12-18T18:11:03+00:00",
+      "last_seen": "2026-12-18T18:11:03+00:00"
+    },
+    {
+      "id": "945704aef4b51be2fbb3",
+      "title": "UX Researcher Intern – Summer 2027 - Job ID: 10592767",
+      "company": "Amazon",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "An internship at Amazon means real responsibility from day one. You'll build ... As a UX Research Intern you will need to think strategically, be ...",
+      "url": "https://www.amazon.jobs/it/jobs/10592767/ux-researcher-intern-summer-2027",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-12-18T18:11:03+00:00",
+      "last_seen": "2026-12-18T18:11:03+00:00"
+    },
+    {
+      "id": "77887c201761f7fda546",
+      "title": "2027 Intern - Research Scientist",
+      "company": "Adobe",
+      "region": "",
+      "location": "Location not verified",
+      "kind": "web",
+      "description": "Mentorship & Impact: 1:1 mentorship from senior Adobe research scientists, with a direct pipeline to transfer groundbreaking ideas to creative tools used by ...",
+      "url": "https://careers.adobe.com/us/en/job/R173345/2027-Intern-Research-Scientist",
+      "source": "Employer-domain search result; posting not verified",
+      "source_date": "",
+      "deadline": null,
+      "deadline_status": "Unverified",
+      "year": 2027,
+      "score": null,
+      "verification_status": "search_lead",
+      "open_verified": false,
+      "research_team_verified": false,
+      "role_track": "research",
+      "reasons": [
+        "Employer URL",
+        "Relevant internship title",
+        "HCI/research or design-method evidence"
+      ],
+      "flags": [
+        "Employer-domain search result, not an independently verified open position",
+        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
+        "No application deadline verified"
+      ],
+      "first_seen": "2026-11-19T21:38:52+00:00",
       "last_seen": "2026-12-17T18:29:10+00:00"
     },
     {
@@ -383,38 +479,6 @@
       ],
       "first_seen": "2026-11-24T00:59:30+00:00",
       "last_seen": "2026-11-26T22:24:22+00:00"
-    },
-    {
-      "id": "8abdfe0c0d880704f9a5",
-      "title": "User Experience Research Intern, PhD, Summer 2027",
-      "company": "Google",
-      "region": "",
-      "location": "Location not verified",
-      "kind": "web",
-      "description": "Google is a global company and, in order to facilitate efficient collaboration and communication globally, English proficiency is a requirement for this ...",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/137409539979780806-user-experience-research-intern-phd-summer-2027",
-      "source": "Employer-domain search result; posting not verified",
-      "source_date": "",
-      "deadline": null,
-      "deadline_status": "Unverified",
-      "year": 2027,
-      "score": null,
-      "verification_status": "search_lead",
-      "open_verified": false,
-      "research_team_verified": false,
-      "role_track": "research",
-      "reasons": [
-        "Employer URL",
-        "Relevant internship title",
-        "HCI/research or design-method evidence"
-      ],
-      "flags": [
-        "Employer-domain search result, not an independently verified open position",
-        "Check 2027 summer dates, PhD eligibility, research mentor and work authorization",
-        "No application deadline verified"
-      ],
-      "first_seen": "2026-11-24T00:59:30+00:00",
-      "last_seen": "2026-11-24T00:59:30+00:00"
     },
     {
       "id": "6c28e39910f4e110a9c8",
@@ -1632,7 +1696,7 @@
         "Year not explicit in job title; placed in research leads"
       ],
       "first_seen": "2026-09-19T16:32:24+00:00",
-      "last_seen": "2026-12-17T18:29:10+00:00"
+      "last_seen": "2026-12-18T18:11:03+00:00"
     },
     {
       "id": "5e893927168af3531818",
@@ -4505,12 +4569,12 @@
   ],
   "coverage": {
     "Microsoft": {
-      "checked_at": "2026-12-17T18:29:10+00:00",
-      "region_searched": "HK",
+      "checked_at": "2026-12-18T18:11:03+00:00",
+      "region_searched": "US",
       "recent_regions": [
+        "US",
         "HK",
         "SG",
-        "US",
         "CA"
       ],
       "raw_results": 9,
@@ -4520,12 +4584,12 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Meta": {
-      "checked_at": "2026-12-17T18:29:10+00:00",
-      "region_searched": "US",
+      "checked_at": "2026-12-18T18:11:03+00:00",
+      "region_searched": "CA",
       "recent_regions": [
+        "CA",
         "US",
         "HK",
-        "CA",
         "SG"
       ],
       "raw_results": 8,
@@ -4535,31 +4599,31 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Autodesk": {
-      "checked_at": "2026-12-17T18:29:10+00:00",
-      "region_searched": "CA",
+      "checked_at": "2026-12-18T18:11:03+00:00",
+      "region_searched": "SG",
       "recent_regions": [
+        "SG",
         "CA",
         "US",
-        "SG",
         "HK"
       ],
-      "raw_results": 9,
+      "raw_results": 8,
       "matched": 0,
       "unresolved": 1,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Adobe": {
-      "checked_at": "2026-12-17T18:29:10+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-18T18:11:03+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "SG",
         "CA",
-        "HK",
         "US"
       ],
       "raw_results": 9,
-      "matched": 1,
+      "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
@@ -4662,7 +4726,7 @@
       "error": null
     },
     "Apple": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "CA",
       "recent_regions": [
         "CA",
@@ -4670,14 +4734,14 @@
         "US",
         "SG"
       ],
-      "raw_results": 9,
+      "raw_results": 7,
       "matched": 0,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "NVIDIA": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "SG",
       "recent_regions": [
         "SG",
@@ -4686,13 +4750,13 @@
         "HK"
       ],
       "raw_results": 9,
-      "matched": 0,
-      "unresolved": 1,
+      "matched": 1,
+      "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "IBM": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "HK",
       "recent_regions": [
         "HK",
@@ -4706,20 +4770,20 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Amazon": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "US",
       "recent_regions": [
         "US",
         "SG"
       ],
-      "raw_results": 9,
+      "raw_results": 8,
       "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Snap": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "CA",
       "recent_regions": [
         "CA",
@@ -4913,7 +4977,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Google": {
-      "checked_at": "2026-11-24T23:03:51+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "US",
       "recent_regions": [
         "US",
@@ -4922,7 +4986,7 @@
         "HK"
       ],
       "raw_results": 9,
-      "matched": 0,
+      "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
@@ -5140,7 +5204,7 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: product design creative tools": {
-      "checked_at": "2026-12-01T03:56:03+00:00",
+      "checked_at": "2026-12-18T18:11:03+00:00",
       "region_searched": "SG",
       "recent_regions": [
         "SG",
@@ -5155,16 +5219,16 @@
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
     },
     "Topic: UX research": {
-      "checked_at": "2026-12-02T11:51:27+00:00",
-      "region_searched": "SG",
+      "checked_at": "2026-12-18T18:11:03+00:00",
+      "region_searched": "HK",
       "recent_regions": [
+        "HK",
         "SG",
         "CA",
-        "HK",
         "US"
       ],
       "raw_results": 9,
-      "matched": 0,
+      "matched": 1,
       "unresolved": 0,
       "error": null,
       "meaning": "One search query this run; recent_regions records up to four latest target regions"
@@ -5632,6 +5696,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-18T18:11:03+00:00",
+      "requests": 12,
+      "received": 95,
+      "new_jobs": 2,
+      "new_historical": 0,
+      "new_unconfirmed": 0,
+      "errors": [],
+      "status": "success"
+    },
     {
       "at": "2026-12-17T18:29:10+00:00",
       "requests": 12,
@@ -6309,19 +6383,9 @@
       "new_unconfirmed": 0,
       "errors": [],
       "status": "success"
-    },
-    {
-      "at": "2026-09-21T18:45:36+00:00",
-      "requests": 12,
-      "received": 100,
-      "new_jobs": 2,
-      "new_historical": 0,
-      "new_unconfirmed": 1,
-      "errors": [],
-      "status": "success"
     }
   ],
-  "last_scan": "2026-12-17T18:29:10+00:00",
+  "last_scan": "2026-12-18T18:11:03+00:00",
   "scanner_version": 4,
   "data_note": "Research search leads are not verified open jobs; 2027 is title evidence only."
 }
